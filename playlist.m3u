@@ -1,0 +1,19 @@
+#EXTM3U
+
+# UK CHANNELS
+#EXTINF:-1 group-title="UK",BBC News
+https://
+#EXTINF:-1 group-title="UK",Sky News
+https://
+
+# AFGHANISTAN
+#EXTINF:-1 group-title="Afghanistan",TOLO
+https://
+#EXTINF:-1 group-title="Afghanistan",Ariana TV
+https://
+
+# PAKISTAN
+#EXTINF:-1 group-title="Pakistan",Geo News
+https://
+#EXTINF:-1 group-title="Pakistan",ARY News
+https://
